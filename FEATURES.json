@@ -1,0 +1,27 @@
+{
+  "mod": "Soul Dialogue Ultimate",
+  "minecraft": "1.21.1",
+  "loader": "Fabric",
+  "editor_key": "I",
+  "dialogue_key": "J",
+  "toggle_key": "H",
+  "reload_key": "O",
+  "next_character_key": "K",
+  "features": [
+    "multiple characters with individual names and portrait resource IDs",
+    "multiple scenes per character",
+    "editable speaker and dialogue text",
+    "unlimited choice list in the JSON data model",
+    "branch targets by scene ID",
+    "four independently configurable windows per scene",
+    "per-window visibility, position, size, background, border, text color and padding",
+    "in-game editor to add/delete/switch characters and scenes",
+    "in-game editor to add/delete/edit choices",
+    "JSON persistence and in-game reload"
+  ],
+  "limitations": [
+    "client-side dialogue only; no server synchronization or NPC trigger integration",
+    "portrait files must be packaged as mod resources; editor stores resource identifiers",
+    "build not executed in this environment because Gradle is not installed"
+  ]
+}

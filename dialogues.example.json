@@ -1,0 +1,146 @@
+{
+  "enabled": true,
+  "uiScale": 100,
+  "characters": {
+    "guide": {
+      "name": "Проводник",
+      "portrait": "souldialogue:textures/portraits/guide.png",
+      "startNode": "start",
+      "nodes": {
+        "start": {
+          "speaker": "???",
+          "text": "Но сейчас... какое счастье ты желаешь сегодня?",
+          "dialogueWindow": {
+            "visible": true,
+            "x": 2,
+            "y": 78,
+            "width": 96,
+            "height": 20,
+            "background": "#08060D",
+            "border": "#D94CFF",
+            "textColor": "#77CFFF",
+            "padding": 10,
+            "pixelBorder": true
+          },
+          "speakerWindow": {
+            "visible": true,
+            "x": 7,
+            "y": 80,
+            "width": 28,
+            "height": 6,
+            "background": "#08060D",
+            "border": "#D94CFF",
+            "textColor": "#77CFFF",
+            "padding": 10,
+            "pixelBorder": true
+          },
+          "portraitWindow": {
+            "visible": true,
+            "x": 75,
+            "y": 47,
+            "width": 22,
+            "height": 45,
+            "background": "#171020",
+            "border": "#D94CFF",
+            "textColor": "#77CFFF",
+            "padding": 10,
+            "pixelBorder": true
+          },
+          "choicesWindow": {
+            "visible": true,
+            "x": 2,
+            "y": 5,
+            "width": 34,
+            "height": 48,
+            "background": "#08060D",
+            "border": "#D94CFF",
+            "textColor": "#77CFFF",
+            "padding": 10,
+            "pixelBorder": true
+          },
+          "choices": [
+            {
+              "text": "Разум",
+              "nextNode": "mind",
+              "color": "#75BFFF",
+              "visible": true
+            },
+            {
+              "text": "Тело",
+              "nextNode": "body",
+              "color": "#E05AB8",
+              "visible": true
+            },
+            {
+              "text": "Воля",
+              "nextNode": "will",
+              "color": "#9BE66A",
+              "visible": true
+            }
+          ]
+        },
+        "mind": {
+          "speaker": "Проводник",
+          "text": "Ты выбираешь путь разума.",
+          "choices": [
+            {
+              "text": "Назад",
+              "nextNode": "start",
+              "color": "#75BFFF",
+              "visible": true
+            }
+          ]
+        },
+        "body": {
+          "speaker": "Проводник",
+          "text": "Ты выбираешь путь тела.",
+          "choices": [
+            {
+              "text": "Назад",
+              "nextNode": "start",
+              "color": "#E05AB8",
+              "visible": true
+            }
+          ]
+        },
+        "will": {
+          "speaker": "Проводник",
+          "text": "Ты выбираешь путь воли.",
+          "choices": [
+            {
+              "text": "Назад",
+              "nextNode": "start",
+              "color": "#9BE66A",
+              "visible": true
+            }
+          ]
+        }
+      }
+    },
+    "wanderer": {
+      "name": "Странник",
+      "portrait": "souldialogue:textures/portraits/wanderer.png",
+      "startNode": "hello",
+      "nodes": {
+        "hello": {
+          "speaker": "Странник",
+          "text": "У каждого странника своя история.",
+          "choices": [
+            {
+              "text": "Продолжить",
+              "nextNode": "hello2",
+              "color": "#D94CFF",
+              "visible": true
+            }
+          ]
+        },
+        "hello2": {
+          "speaker": "Странник",
+          "text": "И теперь начинается твоя.",
+          "choices": []
+        }
+      }
+    }
+  },
+  "activeCharacter": "guide"
+}

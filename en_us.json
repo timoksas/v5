@@ -1,0 +1,8 @@
+{
+  "key.souldialogue.open": "Open dialogue",
+  "key.souldialogue.toggle": "Toggle dialogue system",
+  "key.souldialogue.next_character": "Next character",
+  "key.souldialogue.reload": "Reload dialogue JSON",
+  "key.souldialogue.editor": "Open visual dialogue editor",
+  "category.souldialogue": "Soul Dialogue"
+}

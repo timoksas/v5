@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "souldialogue",
+  "version": "${version}",
+  "name": "Soul Dialogue",
+  "description": "A customizable RPG-style dialogue HUD inspired by neon visual novel interfaces.",
+  "authors": ["Soul Dialogue"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.souldialogue.SoulDialogueClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
